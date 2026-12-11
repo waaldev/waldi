@@ -1189,12 +1189,12 @@ a.quiet:hover { color: var(--ink); }
 
 .composer-send {
   margin-block-start: var(--s5);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--s2) var(--s5);
+  display: grid;
+  gap: var(--s3);
 }
 .composer-send .field-help { margin: 0; }
+.composer-send .btn-follow { justify-self: end; transition: opacity 200ms ease; }
+form:has(.composer-body:invalid) .composer-send .btn-follow { opacity: 0.4; }
 
 /* ---------- email capture (anonymous visitors, end of post) ---------- */
 

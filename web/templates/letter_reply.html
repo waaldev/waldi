@@ -11,8 +11,8 @@
   <label class="visually-hidden" for="reply-body">{{.T "letter.kicker"}}</label>
   <textarea class="composer-body" id="reply-body" name="body" dir="auto" placeholder="{{.T "letter.reply.placeholder" .Inbox.Letter.OtherWriterLabel}}" required minlength="2" maxlength="5000"></textarea>
   <div class="composer-send">
-    <button class="btn-follow" type="submit">{{.T "letter.reply.send"}}</button>
     <p class="field-help">{{.T "letter.body.help"}}</p>
+    <button class="btn-follow" type="submit">{{.T "letter.reply.send"}}</button>
   </div>
 </form>
 {{template "layout-end" .}}
