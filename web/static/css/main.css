@@ -1441,8 +1441,6 @@ a.quiet:hover { color: var(--ink); }
 }
 .letter-composer textarea {
   width: 100%;
-  font: inherit;
-  font-size: var(--text-ui);
   color: var(--ink);
   background: var(--paper-raised);
   border: 1px solid var(--hairline);
