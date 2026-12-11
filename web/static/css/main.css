@@ -1185,6 +1185,7 @@ a.quiet:hover { color: var(--ink); }
 }
 .composer-body:focus { outline: none; }
 .composer-body::placeholder { color: var(--ink-faint); }
+.composer-body:placeholder-shown { unicode-bidi: normal; direction: inherit; }
 .composer-body:lang(fa) { font-size: 1.3125rem; line-height: 1.9; }
 
 .composer-send {
