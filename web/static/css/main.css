@@ -1171,7 +1171,8 @@ a.quiet:hover { color: var(--ink); }
 }
 .composer-body {
   width: 100%;
-  min-height: 40vh;
+  min-height: 12rem;
+  field-sizing: content;
   font-family: var(--font-serif);
   font-size: var(--text-body);
   line-height: 1.65;
@@ -1433,20 +1434,15 @@ a.quiet:hover { color: var(--ink); }
   margin-block: var(--s4) 0;
 }
 
-.letter-composer { margin-block-start: var(--s5); }
+.letter-composer {
+  margin-block-start: var(--s6);
+  padding-block-start: var(--s5);
+  border-block-start: 1px solid var(--hairline);
+}
 .letter-composer[hidden] { display: none !important; }
 .letter-composer .form-title {
   font-size: var(--text-feed);
   margin-block: var(--s5) var(--s4);
-}
-.letter-composer textarea {
-  width: 100%;
-  color: var(--ink);
-  background: var(--paper-raised);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius);
-  padding: var(--s3);
-  resize: vertical;
 }
 
 .form-title {
