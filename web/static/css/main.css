@@ -1165,9 +1165,10 @@ a.quiet:hover { color: var(--ink); }
   white-space: nowrap;
 }
 .composer-to {
-  font-size: var(--text-meta);
+  font-family: var(--font-serif);
+  font-size: var(--text-feed);
   color: var(--ink-soft);
-  margin-block-end: var(--s4);
+  margin-block: 0 var(--s5);
 }
 .composer-body {
   width: 100%;
