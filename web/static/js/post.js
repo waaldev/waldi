@@ -5,9 +5,8 @@
   function openLetter() {
     if (!composer) return
     composer.hidden = false
-    const field = composer.querySelector('textarea')
-    field?.focus()
-    composer.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    composer.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    composer.querySelector('textarea')?.focus({ preventScroll: true })
   }
 
   if (openBtn && composer) {
